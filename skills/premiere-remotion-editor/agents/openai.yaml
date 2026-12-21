@@ -1,0 +1,4 @@
+interface:
+  display_name: "Premiere e Remotion"
+  short_description: "Decupagem, montagem e legendas sincronizadas"
+  default_prompt: "Use $premiere-remotion-editor para mapear minha entrevista em cortes editáveis e conferir o tempo das legendas."

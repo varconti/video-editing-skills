@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sound Design"
+  short_description: "Ritmo musical, SFX locais e mixagem por quadro"
+  default_prompt: "Use $sound-design para ouvir a montagem, preservar o que já funciona e sincronizar só os efeitos que enriquecem a cena."

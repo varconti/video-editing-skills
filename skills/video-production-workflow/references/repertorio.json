@@ -1,0 +1,425 @@
+[
+  {
+    "id": "mg-05-cel-boil",
+    "autor": "MG Styles 15",
+    "titulo": "Traço à mão · Frame-by-Frame / Line Boil",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#05-cel-boil",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Experimental Mixed Media e Kinetic Typography.",
+    "quando": "Abrir uma entrevista com um esboço do produto feito pelo fundador.",
+    "teste": "Alterne três desenhos do contorno e segure a pose quando a fala começar. Aplique lápis irregular no desenho e mantenha o nome em tinta sólida. Faça a ponta do lápis parar um instante antes da primeira palavra.",
+    "limite": "Confira se o traço continua estável depois da compressão.",
+    "tags": [
+      "desenho",
+      "entrevistas",
+      "lápis",
+      "Experimental Mixed Media",
+      "Kinetic Typography"
+    ],
+    "estilo": {
+      "bases": [
+        "Experimental Mixed Media",
+        "Kinetic Typography"
+      ],
+      "move": "Alterne três desenhos do contorno e segure a pose quando a fala começar.",
+      "material": "Aplique lápis irregular no desenho e mantenha o nome em tinta sólida.",
+      "sound": "Faça a ponta do lápis parar um instante antes da primeira palavra."
+    }
+  },
+  {
+    "id": "mg-03-isometric",
+    "autor": "MG Styles 15",
+    "titulo": "Isometria · Isometric 2.5D",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#03-isometric",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em SaaS Demo e 3D Product Animation.",
+    "quando": "Explicar como uma solicitação atravessa serviços conectados.",
+    "teste": "Mantenha a câmera ortográfica e suba um módulo por etapa da narração. Diferencie topo e laterais pela luz e destaque só a rota ativa. Use um toque curto na passagem de dados entre dois módulos.",
+    "limite": "Confira a ordem das conexões com a documentação do produto.",
+    "tags": [
+      "isométrico",
+      "isometria",
+      "diagrama",
+      "conexões",
+      "SaaS Demo",
+      "3D Product Animation"
+    ],
+    "estilo": {
+      "bases": [
+        "SaaS Demo",
+        "3D Product Animation"
+      ],
+      "move": "Mantenha a câmera ortográfica e suba um módulo por etapa da narração.",
+      "material": "Diferencie topo e laterais pela luz e destaque só a rota ativa.",
+      "sound": "Use um toque curto na passagem de dados entre dois módulos."
+    }
+  },
+  {
+    "id": "mg-01-flat-vector",
+    "autor": "MG Styles 15",
+    "titulo": "Vetores planos · Flat Vector",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#01-flat-vector",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em SaaS Demo e Product Launch.",
+    "quando": "Destacar a ação que muda o estado de uma interface.",
+    "teste": "Expanda uma forma a partir do botão e freie antes de exibir a resposta. Reserve a cor de destaque para o estado ativo sobre superfícies foscas. Separe o clique do sinal de sucesso pelo tempo real do processamento.",
+    "limite": "Preserve a posição dos controles e a captura original no momento da prova.",
+    "tags": [
+      "vetor",
+      "flat",
+      "interface",
+      "ui",
+      "SaaS Demo",
+      "Product Launch"
+    ],
+    "estilo": {
+      "bases": [
+        "SaaS Demo",
+        "Product Launch"
+      ],
+      "move": "Expanda uma forma a partir do botão e freie antes de exibir a resposta.",
+      "material": "Reserve a cor de destaque para o estado ativo sobre superfícies foscas.",
+      "sound": "Separe o clique do sinal de sucesso pelo tempo real do processamento."
+    }
+  },
+  {
+    "id": "mg-02-line-art",
+    "autor": "MG Styles 15",
+    "titulo": "Linha contínua · Line Art",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#02-line-art",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em SaaS Demo e Kinetic Typography.",
+    "quando": "Mostrar de onde vem o dado que aparece no painel.",
+    "teste": "Desenhe o caminho da origem ao número e pare antes de revelar a unidade. Use espessura uniforme e arredonde as pontas do traço. Abra um som de atrito durante o percurso e encerre na chegada.",
+    "limite": "Teste em tela pequena se a linha se distingue da grade do gráfico.",
+    "tags": [
+      "traço",
+      "gráfico",
+      "linha",
+      "desenho",
+      "SaaS Demo",
+      "Kinetic Typography"
+    ],
+    "estilo": {
+      "bases": [
+        "SaaS Demo",
+        "Kinetic Typography"
+      ],
+      "move": "Desenhe o caminho da origem ao número e pare antes de revelar a unidade.",
+      "material": "Use espessura uniforme e arredonde as pontas do traço.",
+      "sound": "Abra um som de atrito durante o percurso e encerre na chegada."
+    }
+  },
+  {
+    "id": "mg-04-3d-render",
+    "autor": "MG Styles 15",
+    "titulo": "Produto em 3D · 3D Render",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#04-3d-render",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em 3D Product Animation e Product Launch.",
+    "quando": "Mostrar o encaixe de duas peças antes de revelar o produto montado.",
+    "teste": "Gire até expor o ponto de contato e fixe a câmera no encaixe. Posicione luz lateral ampla e uma sombra de contato entre as peças. Alinhe o ataque ao primeiro contato e ajuste a cauda ao material.",
+    "limite": "Confronte escala, acabamento e folgas com as fotos oficiais.",
+    "tags": [
+      "produto",
+      "material",
+      "3d",
+      "câmera",
+      "3D Product Animation",
+      "Product Launch"
+    ],
+    "estilo": {
+      "bases": [
+        "3D Product Animation",
+        "Product Launch"
+      ],
+      "move": "Gire até expor o ponto de contato e fixe a câmera no encaixe.",
+      "material": "Posicione luz lateral ampla e uma sombra de contato entre as peças.",
+      "sound": "Alinhe o ataque ao primeiro contato e ajuste a cauda ao material."
+    }
+  },
+  {
+    "id": "mg-08-morph",
+    "autor": "MG Styles 15",
+    "titulo": "Transformação de formas · Shape Morph",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#08-morph",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Product Launch e Particle Animation.",
+    "quando": "Ligar a metáfora da abertura ao primeiro objeto da demonstração.",
+    "teste": "Alinhe os contornos por pontos comuns e preserve o centro de massa na troca. Mantenha a mesma cor durante a passagem e termine com a silhueta limpa. Faça o ar crescer no trecho mais rápido e cessar quando a forma assentar.",
+    "limite": "Confira se as duas formas são reconhecíveis antes e depois da transição.",
+    "tags": [
+      "morph",
+      "transformação",
+      "logo",
+      "partículas",
+      "Product Launch",
+      "Particle Animation"
+    ],
+    "estilo": {
+      "bases": [
+        "Product Launch",
+        "Particle Animation"
+      ],
+      "move": "Alinhe os contornos por pontos comuns e preserve o centro de massa na troca.",
+      "material": "Mantenha a mesma cor durante a passagem e termine com a silhueta limpa.",
+      "sound": "Faça o ar crescer no trecho mais rápido e cessar quando a forma assentar."
+    }
+  },
+  {
+    "id": "mg-19-paperclip",
+    "autor": "MG Styles 15",
+    "titulo": "Adesivos explicativos · Sticker Explainer",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#19-paperclip",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Experimental Mixed Media e SaaS Demo.",
+    "quando": "Identificar um detalhe da tela enquanto o apresentador o descreve.",
+    "teste": "Faça a ponta da etiqueta tocar o alvo antes de abrir o rótulo. Use contorno de papel claro e uma sombra curta sob a borda solta. Acentue apenas a primeira aplicação com um toque seco.",
+    "limite": "Deixe livres o cursor, o texto original e a área das legendas.",
+    "tags": [
+      "adesivo",
+      "tela",
+      "explicação",
+      "interface",
+      "Experimental Mixed Media",
+      "SaaS Demo"
+    ],
+    "estilo": {
+      "bases": [
+        "Experimental Mixed Media",
+        "SaaS Demo"
+      ],
+      "move": "Faça a ponta da etiqueta tocar o alvo antes de abrir o rótulo.",
+      "material": "Use contorno de papel claro e uma sombra curta sob a borda solta.",
+      "sound": "Acentue apenas a primeira aplicação com um toque seco."
+    }
+  },
+  {
+    "id": "mg-22-hud",
+    "autor": "MG Styles 15",
+    "titulo": "Painel técnico · Cyberpunk HUD / FUI",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#22-hud",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Cinematic Motion e Particle Animation.",
+    "quando": "Localizar um equipamento em movimento numa abertura tecnológica.",
+    "teste": "Rastreie um detalhe físico e estabilize o marcador antes de abrir a ficha. Limite a grade fina ao entorno do objeto e reserve contraste para os dados. Use um pulso breve ao fixar o marcador e recue sob a voz.",
+    "limite": "Exiba somente medições verificadas e identifique simulações.",
+    "tags": [
+      "hud",
+      "técnico",
+      "dados",
+      "tracking",
+      "tecnologia",
+      "Cinematic Motion",
+      "Particle Animation"
+    ],
+    "estilo": {
+      "bases": [
+        "Cinematic Motion",
+        "Particle Animation"
+      ],
+      "move": "Rastreie um detalhe físico e estabilize o marcador antes de abrir a ficha.",
+      "material": "Limite a grade fina ao entorno do objeto e reserve contraste para os dados.",
+      "sound": "Use um pulso breve ao fixar o marcador e recue sob a voz."
+    }
+  },
+  {
+    "id": "mg-06-collage",
+    "autor": "MG Styles 15",
+    "titulo": "Colagem de recortes · Collage / Cut-out",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#06-collage",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Experimental Mixed Media e Cinematic Motion.",
+    "quando": "Costurar fotos e filmagens de um evento em um sizzle.",
+    "teste": "Alinhe um gesto entre recortes e troque o fundo na virada musical. Prenda a textura de papel à foto e varie a sombra conforme a altura do recorte. Antecipe o som da plateia e pontue uma troca com papel dobrado.",
+    "limite": "Confira se rostos e nomes permanecem legíveis em todos os formatos.",
+    "tags": [
+      "evento",
+      "sizzle",
+      "colagem",
+      "recortes",
+      "fotos",
+      "Experimental Mixed Media",
+      "Cinematic Motion"
+    ],
+    "estilo": {
+      "bases": [
+        "Experimental Mixed Media",
+        "Cinematic Motion"
+      ],
+      "move": "Alinhe um gesto entre recortes e troque o fundo na virada musical.",
+      "material": "Prenda a textura de papel à foto e varie a sombra conforme a altura do recorte.",
+      "sound": "Antecipe o som da plateia e pontue uma troca com papel dobrado."
+    }
+  },
+  {
+    "id": "mg-12-aurora-glass",
+    "autor": "MG Styles 15",
+    "titulo": "Vidro e luz difusa · Aurora & Glassmorphism",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#12-aurora-glass",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Product Launch e SaaS Demo.",
+    "quando": "Apresentar um cartão de produto antes de entrar na captura real.",
+    "teste": "Incline o cartão para a luz e volte à vista frontal antes da leitura. Desfoque apenas o fundo visto pelo vidro e ilumine uma borda por vez. Use uma ressonância curta na chegada e deixe a interface assumir o som.",
+    "limite": "Verifique o contraste do texto nos pontos mais claros do fundo.",
+    "tags": [
+      "vidro",
+      "aurora",
+      "glass",
+      "cartão",
+      "saas",
+      "interface",
+      "Product Launch",
+      "SaaS Demo"
+    ],
+    "estilo": {
+      "bases": [
+        "Product Launch",
+        "SaaS Demo"
+      ],
+      "move": "Incline o cartão para a luz e volte à vista frontal antes da leitura.",
+      "material": "Desfoque apenas o fundo visto pelo vidro e ilumine uma borda por vez.",
+      "sound": "Use uma ressonância curta na chegada e deixe a interface assumir o som."
+    }
+  },
+  {
+    "id": "mg-09-bauhaus",
+    "autor": "MG Styles 15",
+    "titulo": "Geometria Bauhaus · Geometric Bauhaus",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#09-bauhaus",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Kinetic Typography e Product Launch.",
+    "quando": "Dar ritmo ao anúncio de uma série de palestras.",
+    "teste": "Desloque círculos e barras pela grade para abrir espaço a cada nome. Distribua poucos tons da marca em blocos de cor chapada. Associe o grave à forma maior e reserve a batida seguinte para o título.",
+    "limite": "Preserve a linha de base e o tempo de leitura dos nomes longos.",
+    "tags": [
+      "geometria",
+      "palestras",
+      "nomes",
+      "evento",
+      "Kinetic Typography",
+      "Product Launch"
+    ],
+    "estilo": {
+      "bases": [
+        "Kinetic Typography",
+        "Product Launch"
+      ],
+      "move": "Desloque círculos e barras pela grade para abrir espaço a cada nome.",
+      "material": "Distribua poucos tons da marca em blocos de cor chapada.",
+      "sound": "Associe o grave à forma maior e reserve a batida seguinte para o título."
+    }
+  },
+  {
+    "id": "mg-10-synthwave",
+    "autor": "MG Styles 15",
+    "titulo": "Synthwave e VHS · 80s Synthwave / VHS",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#10-synthwave",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Cinematic Motion e Experimental Mixed Media.",
+    "quando": "Passar de uma lembrança em vídeo para a gravação atual de um evento.",
+    "teste": "Conduza as linhas de perspectiva até o mesmo ponto de fuga da filmagem. Restrinja o brilho de neon e o ruído de fita ao plano de época. Dissolva o ruído de fita no ambiente real assim que o plano mudar.",
+    "limite": "Cheque cintilação e separação de cores nas bordas do título.",
+    "tags": [
+      "vhs",
+      "retrô",
+      "neon",
+      "vídeo",
+      "Cinematic Motion",
+      "Experimental Mixed Media"
+    ],
+    "estilo": {
+      "bases": [
+        "Cinematic Motion",
+        "Experimental Mixed Media"
+      ],
+      "move": "Conduza as linhas de perspectiva até o mesmo ponto de fuga da filmagem.",
+      "material": "Restrinja o brilho de neon e o ruído de fita ao plano de época.",
+      "sound": "Dissolva o ruído de fita no ambiente real assim que o plano mudar."
+    }
+  },
+  {
+    "id": "mg-20-pixel",
+    "autor": "MG Styles 15",
+    "titulo": "Pixel art · Pixel Art",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#20-pixel",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Particle Animation e Experimental Mixed Media.",
+    "quando": "Representar o avanço de etapas em uma vinheta para desenvolvedores.",
+    "teste": "Agrupe blocos em posições inteiras e faça cada grupo ocupar uma célula. Amplie por múltiplos inteiros com amostragem pelo vizinho mais próximo. Varie a altura de um pulso eletrônico a cada etapa concluída.",
+    "limite": "Revise cada proporção de entrega para evitar pixels de tamanhos desiguais.",
+    "tags": [
+      "pixel",
+      "arte",
+      "blocos",
+      "jogo",
+      "Particle Animation",
+      "Experimental Mixed Media"
+    ],
+    "estilo": {
+      "bases": [
+        "Particle Animation",
+        "Experimental Mixed Media"
+      ],
+      "move": "Agrupe blocos em posições inteiras e faça cada grupo ocupar uma célula.",
+      "material": "Amplie por múltiplos inteiros com amostragem pelo vizinho mais próximo.",
+      "sound": "Varie a altura de um pulso eletrônico a cada etapa concluída."
+    }
+  },
+  {
+    "id": "mg-07-liquid",
+    "autor": "MG Styles 15",
+    "titulo": "Movimento líquido · Liquid Motion",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#07-liquid",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Particle Animation e 3D Product Animation.",
+    "quando": "Revelar a superfície de um produto numa passagem de marca.",
+    "teste": "Conduza uma frente de líquido pelo volume e deixe as gotas menores chegarem depois. Modele reflexos conforme a curvatura e mantenha o rótulo em camada separada. Una um fluxo contínuo a um único respingo no contato principal.",
+    "limite": "Teste o quadro de leitura sem reflexos atravessando o nome do produto.",
+    "tags": [
+      "fluido",
+      "água",
+      "superfície",
+      "líquido",
+      "Particle Animation",
+      "3D Product Animation"
+    ],
+    "estilo": {
+      "bases": [
+        "Particle Animation",
+        "3D Product Animation"
+      ],
+      "move": "Conduza uma frente de líquido pelo volume e deixe as gotas menores chegarem depois.",
+      "material": "Modele reflexos conforme a curvatura e mantenha o rótulo em camada separada.",
+      "sound": "Una um fluxo contínuo a um único respingo no contato principal."
+    }
+  },
+  {
+    "id": "mg-18-hanazi",
+    "autor": "MG Styles 15",
+    "titulo": "Legendas expressivas · Variety Captions",
+    "url": "https://vincentwei1021.github.io/mg-styles-15/#18-hanazi",
+    "base": "Referência de estilo do catálogo MG Styles 15. Direção proposta localmente.",
+    "observado": "Aplicações sugeridas em Kinetic Typography e Experimental Mixed Media.",
+    "quando": "Destacar uma palavra decisiva em um corte vertical de entrevista.",
+    "teste": "Faça a palavra ganhar peso na sílaba tônica sem mover o restante da frase. Aplique cor ou contorno à ênfase e use uma base uniforme nas outras palavras. Deixe a voz marcar o ritmo e preserve o silêncio antes da resposta.",
+    "limite": "Confira a transcrição, as quebras de linha e as áreas cobertas pelo aplicativo.",
+    "tags": [
+      "legendas",
+      "texto",
+      "vertical",
+      "shorts",
+      "Kinetic Typography",
+      "Experimental Mixed Media"
+    ],
+    "estilo": {
+      "bases": [
+        "Kinetic Typography",
+        "Experimental Mixed Media"
+      ],
+      "move": "Faça a palavra ganhar peso na sílaba tônica sem mover o restante da frase.",
+      "material": "Aplique cor ou contorno à ênfase e use uma base uniforme nas outras palavras.",
+      "sound": "Deixe a voz marcar o ritmo e preserve o silêncio antes da resposta."
+    }
+  }
+]

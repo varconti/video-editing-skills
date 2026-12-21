@@ -1,0 +1,4 @@
+interface:
+  display_name: "Produção de vídeo"
+  short_description: "Do roteiro à montagem e ao acabamento por cena"
+  default_prompt: "Use $video-production-workflow para transformar meu roteiro em um animatic editável e revisar o ritmo das cenas."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisão de mídia"
+  short_description: "Confira a exportação, as emendas e o som"
+  default_prompt: "Use $media-delivery-qc para verificar meu render e mostrar os pontos que merecem revisão com timecode."
